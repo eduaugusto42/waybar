@@ -1,0 +1,60 @@
+@import "colors.css";
+
+* {
+		all: unset;
+		font-family: "Rubik", "JetBrainsMono Nerd Font Propo", "Noto Sans CJK JP", "Noto Sans CJK KR";
+}
+
+tooltip {
+		background-color: alpha(@base, 0.75);
+		color: @text;
+		border: 2px solid @rose;
+		border-radius: 20px;
+}
+
+tooltip box {
+		margin: 4px;
+		padding: 4px;
+}
+
+window#waybar {
+	background-color: @base;
+	color: @text;
+}
+
+.modules-left{
+		padding: 0px 12px;
+}
+.modules-right{
+		padding: 0px 12px;
+}
+
+#clock {
+		font-weight: 500;
+}
+
+#workspaces {
+		padding: 2px 4px;
+		margin: 2px 0;
+		border-radius: 99px;
+}
+
+#workspaces button.empty {
+		color: @muted;
+}
+
+#workspaces button {
+		color: @text;
+		padding: 2px 4px;
+		border-radius: 99px;
+		margin: 0 2px;
+		transition: all 300ms ease-in-out;
+		min-width: 7px;
+}
+
+#workspaces button.active {
+		color: @rose;
+		min-width: 1.5rem;
+		font-weight: 500;
+		transition: none;
+}
